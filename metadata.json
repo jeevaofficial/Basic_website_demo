@@ -1,0 +1,6 @@
+{
+  "name": "Lumen Learning Hub",
+  "description": "Small-group tutoring studio for ages 9–17 in mathematics, coding, visual design, and exam preparation with mentor-led tables of six or fewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,558 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Services — Lumen Learning Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="466214dbdef15dd6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'paper-sage': '#EBF1EC',
+        'paper-warm': '#F0EDDE',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#123000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F4800',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#516442',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D1E7BC',
+        'light-on-secondary-container': '#102005',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#F9FAF0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F5EA',
+        'light-surface-container': '#EDEFE5',
+        'light-surface-container-high': '#E7E9DF',
+        'light-on-surface': '#1A1C16',
+        'light-on-surface-variant': '#43493C',
+        'light-outline': '#73796B',
+        'light-outline-variant': '#C2C9B8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Source Serif 4"', 'sans-serif'],
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"Karla"', 'sans-serif'],
+        'body': ['"Karla"', 'sans-serif'],
+        'label': ['"Karla"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '220ms',
+        'media-zoom': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'media-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'media-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- STICKY NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../lumen-starter-website/LumenLearningHub.html" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-md p-1">
+          <div class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0 transition-transform duration-state-change group-hover:scale-105">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v3"></path>
+              <path d="M5.6 5.6l2.1 2.1"></path>
+              <path d="M18.4 5.6l-2.1 2.1"></path>
+              <path d="M8 14a4 4 0 1 1 8 0c0 1.8-1.2 3-2 4H10c-.8-1-2-2.2-2-4z"></path>
+              <path d="M10 21h4"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-primary leading-none" data-design-text-token="title-lg">Lumen</span>
+            <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Learning Hub</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-1.5">
+          <a href="../lumen-starter-website/LumenLearningHub.html" class="px-3 py-1.5 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-primary hover:bg-paper-sage transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about-intro" aria-current="page" class="px-3 py-1.5 rounded-full font-label text-label-lg text-light-primary bg-paper-sage transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About / Services</span>
+          </a>
+          <a href="../lumen-starter-website/LumenLearningHub.html#gallery" class="px-3 py-1.5 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-primary hover:bg-paper-sage transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Gallery</span>
+          </a>
+          <a href="../lumen-starter-website/LumenLearningHub.html#testimonials" class="px-3 py-1.5 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-primary hover:bg-paper-sage transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Testimonials</span>
+          </a>
+          <a href="../lumen-contact/ContactUs.html" class="px-3 py-1.5 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-primary hover:bg-paper-sage transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../lumen-contact/ContactUs.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-full bg-light-primary-container text-light-on-primary-container px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Contact Us</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary transition-colors duration-state-change hover:bg-paper-sage focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-2">
+          <a href="../lumen-starter-website/LumenLearningHub.html" class="mobile-nav-link px-gutter-md py-3 rounded-md font-label text-label-lg text-light-on-surface hover:bg-paper-sage transition-colors">Home</a>
+          <a href="#about-intro" aria-current="page" class="mobile-nav-link px-gutter-md py-3 rounded-md font-label text-label-lg text-light-primary bg-paper-sage transition-colors">About / Services</a>
+          <a href="../lumen-starter-website/LumenLearningHub.html#gallery" class="mobile-nav-link px-gutter-md py-3 rounded-md font-label text-label-lg text-light-on-surface hover:bg-paper-sage transition-colors">Gallery</a>
+          <a href="../lumen-starter-website/LumenLearningHub.html#testimonials" class="mobile-nav-link px-gutter-md py-3 rounded-md font-label text-label-lg text-light-on-surface hover:bg-paper-sage transition-colors">Testimonials</a>
+          <a href="../lumen-contact/ContactUs.html" class="mobile-nav-link px-gutter-md py-3 rounded-md font-label text-label-lg text-light-on-surface hover:bg-paper-sage transition-colors">Contact</a>
+          <a href="../lumen-contact/ContactUs.html" class="mobile-nav-link mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-light-primary-container text-light-on-primary-container px-gutter-lg py-3 font-label text-label-lg hover:bg-light-primary transition-colors">
+            <span>Contact Us</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- DETAILED BUSINESS INTRODUCTION (ABOUT) -->
+      <section id="about-intro" class="scroll-mt-20 bg-gradient-to-br from-paper-warm via-light-surface to-paper-sage py-section-sm lg:py-section-lg border-b border-light-outline-variant/60">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvENbZ-W8ewjmVQGwRNbZKNcz8v_2RiSUb_W_YGt7pDXYp0SXTFe2mHvHHlWDR5U0zWEr2i6dBuWGbAvxMAgFd_lxjSGKgsYdkcXDGuSwQiaApI39p3HJujllIzMLRUHJHrJcFW0RzipzfOFPDtm_YGoDJeKd1lJ2Du8OCnckjo0kYEY23AV3LGZsj-lUkAXAz2AMOYIa0P2J6BJ5nOs08cMz8XnuNyUdac_mQ3Y_Ckq0Otg" alt="Lumen Learning Hub founders standing beside oak bookshelves in the sunlit studio" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="f5b66595e20130c8===../../images/about_team.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">About Lumen Learning Hub</span>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+                Patient, structured mentorship built around every learner
+              </h1>
+            </div>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Founded in 2018 by two veteran classroom educators, Lumen Learning Hub was created as a calm alternative to overcrowded tuition halls. Every table seats at most six students so mentors can spot misconceptions early and guide independent problem-solving.
+            </p>
+
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              From primary literacy and visual mathematics to secondary STEM, exam readiness, and executive-function coaching, we pair printed diagnostic workbooks with bi-weekly family progress notes.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-1">
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-1 shadow-sm">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">2018</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Serving Portland families</span>
+              </div>
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-1 shadow-sm">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">6 Max</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Students per mentor table</span>
+              </div>
+              <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-1 shadow-sm">
+                <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">98%</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Parent satisfaction rating</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES SECTION -->
+      <section id="services-list" class="scroll-mt-20 bg-paper-sage py-section-sm lg:py-section-lg border-b border-light-outline-variant/60">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Our Tuition Programmes</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+              Helping Students Learn With Confidence
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Structured, small-group programmes tailored to each student&#39;s grade level, learning pace, and academic goals.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+                  </div>
+                  <div>
+                    <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Primary School Tuition</h2>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Grades 1–6 • Core Subjects</p>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Strong foundations in reading comprehension, writing fluency, and visual mathematics through gentle guided practice.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-surface-container">
+                <a href="../lumen-contact/ContactUs.html?service=Primary+School+Tuition" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-body-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">science</span>
+                  </div>
+                  <div>
+                    <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Secondary School Tuition</h2>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Grades 7–11 • STEM &amp; English</p>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Deep concept clarity in algebra, geometry, sciences, and analytical essay writing with weekly problem sets.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-surface-container">
+                <a href="../lumen-contact/ContactUs.html?service=Secondary+School+Tuition" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-body-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment_turned_in</span>
+                  </div>
+                  <div>
+                    <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Exam Preparation</h2>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Finals &amp; Entrance</p>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Timed mock papers, marking-scheme walkthroughs, and calm pacing techniques to build exam-day composure.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-surface-container">
+                <a href="../lumen-contact/ContactUs.html?service=Exam+Preparation" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-body-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Service 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex items-center gap-3">
+                  <div class="w-12 h-12 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">psychology</span>
+                  </div>
+                  <div>
+                    <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Personalised Learning Support</h2>
+                    <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1-on-1 &amp; Study Skills</p>
+                  </div>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Individualised study plans, executive-function coaching, and targeted catch-up support tailored to each learner.
+                </p>
+              </div>
+              <footer class="pt-3 border-t border-light-surface-container">
+                <a href="../lumen-contact/ContactUs.html?service=Personalised+Learning+Support" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <span class="material-symbols-outlined text-body-lg transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US SECTION -->
+      <section class="bg-light-surface py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">The Lumen Difference</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+              Why Families Choose Lumen
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_check</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Personalised Attention</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Maximum six students per table so every question is heard and every concept is checked in real time.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Experienced Educators</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Dedicated subject specialists with classroom teaching backgrounds who explain complex ideas simply.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">spa</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Supportive Learning Environment</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Sunlit, distraction-free study rooms where students feel safe to ask questions and learn from mistakes.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="w-11 h-11 rounded-md bg-paper-sage flex items-center justify-center text-light-primary shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">trending_up</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Progress-Focused Teaching</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Clear term milestones and bi-weekly parent updates so families always see steady, measurable growth.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- CTA BANNER -->
+          <div class="rounded-xl bg-gradient-to-r from-paper-sage via-paper-warm to-paper-sage border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg shadow-sm">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">Free Diagnostic &amp; Study Plan</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+                Give Your Child the Confidence to Shine
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Meet with our lead educator for a relaxed 30-minute assessment and discover the right small-group fit.
+              </p>
+            </div>
+            <a href="../lumen-contact/ContactUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-2 rounded-full bg-light-primary-container text-light-on-primary-container px-gutter-xl py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg">Book a Free Consultation</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-light-primary text-light-on-primary pt-section-sm pb-24">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-md bg-light-surface-container-lowest text-light-primary flex items-center justify-center shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v3"></path>
+                  <path d="M5.6 5.6l2.1 2.1"></path>
+                  <path d="M18.4 5.6l-2.1 2.1"></path>
+                  <path d="M8 14a4 4 0 1 1 8 0c0 1.8-1.2 3-2 4H10c-.8-1-2-2.2-2-4z"></path>
+                  <path d="M10 21h4"></path>
+                </svg>
+              </div>
+              <span class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">Lumen Learning Hub</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-primary/85 max-w-sm" data-design-text-token="body-sm">
+              Small-group tutoring in primary, secondary, and exam preparation—helping local students build steady confidence every week.
+            </p>
+            <div class="flex items-center gap-3 pt-1">
+              <a href="../lumen-contact/ContactUs.html" aria-label="Instagram" class="w-9 h-9 rounded-full border border-light-on-primary/30 flex items-center justify-center text-light-on-primary hover:bg-light-on-primary/10 transition-colors">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="../lumen-contact/ContactUs.html" aria-label="Facebook" class="w-9 h-9 rounded-full border border-light-on-primary/30 flex items-center justify-center text-light-on-primary hover:bg-light-on-primary/10 transition-colors">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </a>
+              <a href="../lumen-contact/ContactUs.html" aria-label="LinkedIn" class="w-9 h-9 rounded-full border border-light-on-primary/30 flex items-center justify-center text-light-on-primary hover:bg-light-on-primary/10 transition-colors">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-2 flex flex-col gap-3">
+            <h3 class="font-label text-label-sm uppercase text-light-on-primary/75" data-design-text-token="label-sm">Quick Links</h3>
+            <ul class="flex flex-col gap-2">
+              <li><a href="../lumen-starter-website/LumenLearningHub.html" class="font-body text-body-sm text-light-on-primary hover:underline">Home</a></li>
+              <li><a href="#about-intro" class="font-body text-body-sm text-light-on-primary hover:underline">About / Services</a></li>
+              <li><a href="../lumen-starter-website/LumenLearningHub.html#gallery" class="font-body text-body-sm text-light-on-primary hover:underline">Gallery</a></li>
+              <li><a href="../lumen-starter-website/LumenLearningHub.html#testimonials" class="font-body text-body-sm text-light-on-primary hover:underline">Testimonials</a></li>
+              <li><a href="../lumen-contact/ContactUs.html" class="font-body text-body-sm text-light-on-primary hover:underline">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-3 flex flex-col gap-3">
+            <h3 class="font-label text-label-sm uppercase text-light-on-primary/75" data-design-text-token="label-sm">Services</h3>
+            <ul class="flex flex-col gap-2">
+              <li><a href="../lumen-services/ServicesAndBenefits.html" class="font-body text-body-sm text-light-on-primary hover:underline">Primary School Tuition</a></li>
+              <li><a href="../lumen-services/ServicesAndBenefits.html" class="font-body text-body-sm text-light-on-primary hover:underline">Secondary School Tuition</a></li>
+              <li><a href="../lumen-services/ServicesAndBenefits.html" class="font-body text-body-sm text-light-on-primary hover:underline">Exam Preparation</a></li>
+              <li><a href="../lumen-services/ServicesAndBenefits.html" class="font-body text-body-sm text-light-on-primary hover:underline">Personalised Learning Support</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-3 flex flex-col gap-3">
+            <h3 class="font-label text-label-sm uppercase text-light-on-primary/75" data-design-text-token="label-sm">Contact</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-sm text-light-on-primary/90">
+              <li class="tabular-nums">+1 (503) 555-0194</li>
+              <li>hello@lumenlearninghub.com</li>
+              <li>418 Alder Grove Lane, Suite 204, Portland, OR</li>
+              <li class="tabular-nums">Mon – Sat: 9:00 AM – 7:00 PM</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-light-on-primary/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <p class="font-body text-body-sm text-light-on-primary/80" data-design-text-token="body-sm">
+            © 2027 Lumen Learning Hub. All rights reserved.
+          </p>
+          <div class="flex items-center gap-gutter-md font-body text-body-sm text-light-on-primary/80">
+            <a href="../lumen-contact/ContactUs.html" class="hover:text-light-on-primary hover:underline">Privacy Policy</a>
+            <a href="../lumen-contact/ContactUs.html" class="hover:text-light-on-primary hover:underline">Terms and Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="../lumen-contact/ContactUs.html" aria-label="Chat with us on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2.5 rounded-full bg-whatsapp text-on-whatsapp px-4 py-3 shadow-lg transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.98.58 3.83 1.58 5.39L2.5 21.5l4.23-1.06A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.43 1.33-1.99 1.41-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.12.08.7-.17 1.4z"></path>
+    </svg>
+    <span class="hidden sm:inline font-label text-label-lg" data-design-text-token="label-lg">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('mobile-menu-icon');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggleBtn && mobileMenu && menuIcon) {
+        toggleBtn.addEventListener('click', function () {
+          const isOpen = !mobileMenu.hasAttribute('hidden');
+          if (isOpen) {
+            mobileMenu.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          } else {
+            mobileMenu.removeAttribute('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'true');
+            menuIcon.textContent = 'close';
+          }
+        });
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
